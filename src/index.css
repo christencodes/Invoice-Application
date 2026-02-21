@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  @apply h-full;
+}
+
+@theme {
+  --purple1: #7c5dfa;
+  --purple2: #9277ff;
+  --jelly-dark: #1e2139;
+  --dark-blueberry: #252945;
+  --cloudy-white: #dfe3fa;
+  --stormy-sky: #888eb0;
+  --yogurt-blue: #7e88c3;
+  --eyes-closed: #0c0e16;
+  --strawberry-lover: #ec5757;
+  --pink-infatuation: #ff9797;
+  --blank-paper: #f8f8fb;
+  --deep-thoughts: #141625;
+}
+
+.heading-L {
+  @apply font-bold text-4xl leading-8 tracking-[-1px];
+}
+
+.heading-M {
+  @apply font-bold text-2xl leading-5 tracking-[-0.75px];
+}
+
+.heading-S {
+  @apply font-bold text-base leading-6 tracking-[-0.25px];
+}
+
+.heading-S-Variant {
+  @apply font-bold text-base leading-3.5 tracking-[-0.25px];
+}
+
+.body-paragraph {
+  @apply font-medium text-sm leading-3.5 tracking-[-0.1px];
+}
+
+.body-paragraph-Variant {
+  @apply font-medium text-sm leading-3.5 tracking-[-0.25px];
+}
