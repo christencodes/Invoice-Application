@@ -14,7 +14,7 @@ export default function Sidebar() {
       </div>
       <div className="flex flex-col justify-center items-center">
         <div className="p-5 pb-8 w-full flex items-center justify-center">
-          <img className="h-5 w-5" src={moon} alt="" />
+          <img className="h-5 w-5 hover:cursor-pointer" src={moon} alt="" />
         </div>
 
         <div className="p-5 pt-8 border-t-2 border-(--cloudy-white)/10 w-full flex items-center justify-center">
